@@ -1,0 +1,21 @@
+[workspace]
+authors = ["Allen Mathew <allen.mathew@xanadu.ai>"]
+channels = ['conda-forge']
+name = "allen-compiler"
+platforms = ['osx-arm64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+llvmdev = "21.*"
+mlir = "21.*"
+c-compiler = ">=2.0.0,<3"
+cxx-compiler = ">=2.0.0,<3"
+cmake = ">=4.5.1,<5"
+ninja = ">=1.13.2,<2"
+python = "3.12.*"
+pybind11 = ">=3.1.0,<4"
+zlib = ">=1.3.2,<2"
+zstd = ">=1.6.0,<2"
+libxml2 = ">=2.15.4,<3"
