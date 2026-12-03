@@ -26,5 +26,11 @@ uintptr_t compileMLIRAndGetPtr(const std::string &mlirText,
                                const std::string &funcName,
                                const std::string &runtimeLibPath,
                                std::string &errMsg) {
-    
+                            
+    llvm::LLVMContext llvmContext;
+    std::unique_ptr<llvm::Module> llvmModule = mlir::translateModuleToLLVMIR(&mlirText, llvmContext);
+    if (!llvmModule) {
+        errMsg = "Failed to lower MLIR to LLVM dialect.";
+        return 0;
+    }
 }

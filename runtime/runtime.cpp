@@ -10,7 +10,7 @@ extern "C" int64_t __qubit_test(
     int64_t stride0
 ) {
     int64_t *data = aligned_ptr + offset;
-    return data[0] * 100 + 7;
+    return data[0];
 }
 
 // taking in an array with 2 elements representing a qubit state and applying NOT

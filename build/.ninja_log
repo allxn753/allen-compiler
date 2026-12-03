@@ -1,0 +1,7 @@
+# ninja log v7
+3	108	1796328566723639262	CMakeFiles/qubit_runtime.dir/runtime/runtime.cpp.o	d9199dbd4a0aba18
+108	199	1796328566823203351	libqubit_runtime.dylib	33b39edfb95cf773
+10	1520	1796328566728947135	CMakeFiles/allen_compiler_cpp.dir/src/PyBridge.cpp.o	f1f7650f4d532230
+42	1826	1796329134484662092	CMakeFiles/allen_compiler_cpp.dir/src/PyBridge.cpp.o	f1f7650f4d532230
+45	357	1796331366323500144	CMakeFiles/qubit_runtime.dir/runtime/runtime.cpp.o	d9199dbd4a0aba18
+357	476	1796331366631633334	libqubit_runtime.dylib	33b39edfb95cf773
